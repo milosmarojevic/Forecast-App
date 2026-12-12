@@ -210,6 +210,19 @@ MAIN QUERIES
   }
 }
 
+@media (max-width: 430px) {
+  .weather-icon {
+    width: 11rem;
+  }
+  .location-main-info .temparature-info p {
+    font-size: 6rem;
+  }
+
+  .location-container .side-container {
+    padding: 1 rem;
+  }
+}
+
 @media (max-width: 385px) {
   .weather-icon {
     width: 12rem;
