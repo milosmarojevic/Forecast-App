@@ -221,6 +221,18 @@ MAIN QUERIES
   .location-container .side-container {
     padding: 1 rem;
   }
+
+  .side-container .card {
+    gap: 0.1rem;
+  }
+
+  .side-container .card .amount-text {
+    font-size: 1.5rem;
+  }
+
+  .side-container .card svg {
+    font-size: 1.5rem;
+  }
 }
 
 @media (max-width: 385px) {
