@@ -7,9 +7,9 @@ MODAL QUERIES
 @media (max-width: 670px) {
   .search-container {
     justify-content: center;
-    gap: 4rem;
+    gap: 2rem;
     min-height: 30dvh;
-    padding: 0.5rem;
+    padding: 2rem;
   }
 
   .search-form {
@@ -17,16 +17,19 @@ MODAL QUERIES
   }
 
   .search-container .input-field {
-    width: 60%;
+    width: 70%;
   }
 
   .search-container .form-btn {
     width: 25%;
   }
 
-  .search-container .input-field,
   .search-container .form-btn,
   .search-again-btn {
+    font-size: 1.4rem;
+  }
+
+  .search-container .input-field::placeholder {
     font-size: 1.4rem;
   }
 
@@ -61,11 +64,11 @@ MODAL QUERIES
 
   .search-container .input-field {
     width: 100%;
-    height: 2rem;
+    height: 2.5rem;
   }
 
   .search-container .form-btn {
-    height: 2rem;
+    height: 2.5rem;
     width: 35%;
   }
 
